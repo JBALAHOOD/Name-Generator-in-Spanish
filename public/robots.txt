@@ -1,0 +1,22 @@
+User-agent: *
+Allow: /
+
+# Sitemap
+Sitemap: https://generador-nombres.com/sitemap.xml
+
+# Disallow crawling of development files
+Disallow: /src/
+Disallow: /node_modules/
+Disallow: /*.json$
+Disallow: /*.js.map$
+Disallow: /*.css.map$
+
+# Allow crawling of main pages
+Allow: /
+Allow: /nombres-restaurantes
+Allow: /nombres-moda
+Allow: /nombres-tecnologia
+Allow: /nombres-servicios
+
+# Crawl delay (optional)
+Crawl-delay: 1
